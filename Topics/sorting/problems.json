@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-30T03:46:50.453Z",
+  "updatedAt": "2026-11-30T03:50:21.262Z",
   "problems": [
     {
       "frontendId": "15",
@@ -164,6 +164,26 @@
           "path": "0561-array-partition/0561-array-partition.cpp",
           "sha": "5cce8b865acc2e419b6f71261399c3ae7d749ca2",
           "lastSyncedAt": "2026-11-30T03:14:32.985Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "757",
+      "title": "Set Intersection Size At Least Two",
+      "slug": "set-intersection-size-at-least-two",
+      "problemName": "0757-set-intersection-size-at-least-two",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/set-intersection-size-at-least-two/",
+      "folderPath": "0757-set-intersection-size-at-least-two/",
+      "readmePath": "0757-set-intersection-size-at-least-two/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0757-set-intersection-size-at-least-two.java",
+          "path": "0757-set-intersection-size-at-least-two/0757-set-intersection-size-at-least-two.java",
+          "sha": "4dc454f8d4ca224030597ec57909e0dede6335fe",
+          "lastSyncedAt": "2026-11-30T03:50:21.262Z"
         }
       ]
     },
