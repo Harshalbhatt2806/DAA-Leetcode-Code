@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T03:52:18.456Z",
+  "updatedAt": "2026-11-30T03:52:48.853Z",
   "problems": [
     {
       "frontendId": "1",
@@ -564,6 +564,26 @@
           "path": "0654-maximum-binary-tree/0654-maximum-binary-tree.cpp",
           "sha": "823afd9bdda3163caadec61460a7bf8acc892886",
           "lastSyncedAt": "2026-11-30T03:29:20.476Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "717",
+      "title": "1-bit and 2-bit Characters",
+      "slug": "1-bit-and-2-bit-characters",
+      "problemName": "0717-1-bit-and-2-bit-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/1-bit-and-2-bit-characters/",
+      "folderPath": "0717-1-bit-and-2-bit-characters/",
+      "readmePath": "0717-1-bit-and-2-bit-characters/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0717-1-bit-and-2-bit-characters.cpp",
+          "path": "0717-1-bit-and-2-bit-characters/0717-1-bit-and-2-bit-characters.cpp",
+          "sha": "a217be9c96db15126e09cd9a719f8513aaf600ba",
+          "lastSyncedAt": "2026-11-30T03:52:48.853Z"
         }
       ]
     },
