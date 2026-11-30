@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-11-30T03:27:58.543Z",
+  "updatedAt": "2026-11-30T03:28:34.344Z",
   "problems": [
     {
       "frontendId": "240",
@@ -344,6 +344,26 @@
           "path": "3653-xor-after-range-multiplication-queries-i/3653-xor-after-range-multiplication-queries-i.cpp",
           "sha": "e14de1291cab855786ff2e074be9adde87181808",
           "lastSyncedAt": "2026-11-30T03:16:29.842Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3719",
+      "title": "Longest Balanced Subarray I",
+      "slug": "longest-balanced-subarray-i",
+      "problemName": "3719-longest-balanced-subarray-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-balanced-subarray-i/",
+      "folderPath": "3719-longest-balanced-subarray-i/",
+      "readmePath": "3719-longest-balanced-subarray-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3719-longest-balanced-subarray-i.cpp",
+          "path": "3719-longest-balanced-subarray-i/3719-longest-balanced-subarray-i.cpp",
+          "sha": "4763deea904f323ff747e0b63f7c9a367ee51d49",
+          "lastSyncedAt": "2026-11-30T03:28:34.344Z"
         }
       ]
     },
