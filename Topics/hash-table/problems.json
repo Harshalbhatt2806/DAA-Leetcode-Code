@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-30T03:44:19.040Z",
+  "updatedAt": "2026-11-30T03:46:50.453Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,26 @@
           "path": "1763-longest-nice-substring/1763-longest-nice-substring.cpp",
           "sha": "8707ac94ddcefb8b40c18b7f20e1870dfa990273",
           "lastSyncedAt": "2026-11-30T03:30:47.685Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2154",
+      "title": "Keep Multiplying Found Values by Two",
+      "slug": "keep-multiplying-found-values-by-two",
+      "problemName": "2154-keep-multiplying-found-values-by-two",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/keep-multiplying-found-values-by-two/",
+      "folderPath": "2154-keep-multiplying-found-values-by-two/",
+      "readmePath": "2154-keep-multiplying-found-values-by-two/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2154-keep-multiplying-found-values-by-two.cpp",
+          "path": "2154-keep-multiplying-found-values-by-two/2154-keep-multiplying-found-values-by-two.cpp",
+          "sha": "073f4589a56441d755024ee8a9ab2749d9c5bd47",
+          "lastSyncedAt": "2026-11-30T03:46:50.453Z"
         }
       ]
     },
