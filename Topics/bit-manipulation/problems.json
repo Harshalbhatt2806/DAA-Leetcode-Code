@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-11-30T03:32:15.127Z",
+  "updatedAt": "2026-11-30T03:32:25.128Z",
   "problems": [
     {
       "frontendId": "136",
@@ -24,6 +24,26 @@
           "path": "0136-single-number/0136-single-number.cpp",
           "sha": "b4d5f7988aa98f2d73ee9dd11d9e97d9abce04ba",
           "lastSyncedAt": "2026-11-30T03:15:01.721Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "190",
+      "title": "Reverse Bits",
+      "slug": "reverse-bits",
+      "problemName": "0190-reverse-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-bits/",
+      "folderPath": "0190-reverse-bits/",
+      "readmePath": "0190-reverse-bits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0190-reverse-bits.cpp",
+          "path": "0190-reverse-bits/0190-reverse-bits.cpp",
+          "sha": "0e227493e3496509e629e6c832112792b9c333e8",
+          "lastSyncedAt": "2026-11-30T03:32:25.128Z"
         }
       ]
     },
