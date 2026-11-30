@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T03:06:35.335Z",
+  "updatedAt": "2026-11-30T03:07:51.369Z",
   "problems": [
     {
       "frontendId": "189",
@@ -184,6 +184,26 @@
           "path": "2520-count-the-digits-that-divide-a-number/2520-count-the-digits-that-divide-a-number.cpp",
           "sha": "8ed2e9b2f1f9a4cff60f3e2ffb34d158a51b0cf2",
           "lastSyncedAt": "2026-11-30T03:06:27.022Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2864",
+      "title": "Maximum Odd Binary Number",
+      "slug": "maximum-odd-binary-number",
+      "problemName": "2864-maximum-odd-binary-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-odd-binary-number/",
+      "folderPath": "2864-maximum-odd-binary-number/",
+      "readmePath": "2864-maximum-odd-binary-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2864-maximum-odd-binary-number.cpp",
+          "path": "2864-maximum-odd-binary-number/2864-maximum-odd-binary-number.cpp",
+          "sha": "9f819a37cc6a8ae6a1188a8f38f5ddf158d8ceeb",
+          "lastSyncedAt": "2026-11-30T03:07:51.369Z"
         }
       ]
     }
