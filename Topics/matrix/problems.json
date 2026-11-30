@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-11-30T03:09:36.470Z",
+  "updatedAt": "2026-11-30T03:16:48.466Z",
   "problems": [
     {
       "frontendId": "3402",
@@ -24,6 +24,26 @@
           "path": "3402-minimum-operations-to-make-columns-strictly-increasing/3402-minimum-operations-to-make-columns-strictly-increasing.cpp",
           "sha": "aa368cdccc301d1788c2e63322bac79b3943a39b",
           "lastSyncedAt": "2026-11-30T03:09:36.470Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3537",
+      "title": "Fill a Special Grid",
+      "slug": "fill-a-special-grid",
+      "problemName": "3537-fill-a-special-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/fill-a-special-grid/",
+      "folderPath": "3537-fill-a-special-grid/",
+      "readmePath": "3537-fill-a-special-grid/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3537-fill-a-special-grid.cpp",
+          "path": "3537-fill-a-special-grid/3537-fill-a-special-grid.cpp",
+          "sha": "d32ab9ac0309e45f9e2f2e91fd2683d165859183",
+          "lastSyncedAt": "2026-11-30T03:16:48.466Z"
         }
       ]
     }
