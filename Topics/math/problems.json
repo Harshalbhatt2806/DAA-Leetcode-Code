@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T04:02:50.363Z",
+  "updatedAt": "2026-11-30T04:03:13.760Z",
   "problems": [
     {
       "frontendId": "2",
@@ -483,7 +483,7 @@
           "filename": "4000-largest-integer-with-given-digit-sum.cpp",
           "path": "4000-largest-integer-with-given-digit-sum/4000-largest-integer-with-given-digit-sum.cpp",
           "sha": "5ba8a44d90c6fd86a0889eea27e798f383fc4bbd",
-          "lastSyncedAt": "2026-11-30T03:12:37.037Z"
+          "lastSyncedAt": "2026-11-30T04:03:13.760Z"
         }
       ]
     }
