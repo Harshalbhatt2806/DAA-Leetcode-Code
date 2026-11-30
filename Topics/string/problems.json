@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T03:08:30.677Z",
+  "updatedAt": "2026-11-30T03:08:41.766Z",
   "problems": [
     {
       "frontendId": "125",
@@ -104,6 +104,26 @@
           "path": "1108-defanging-an-ip-address/1108-defanging-an-ip-address.cpp",
           "sha": "dc524c06c0c7e58626feb948e8c7e8698267aba7",
           "lastSyncedAt": "2026-11-30T03:04:19.619Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1974",
+      "title": "Minimum Time to Type Word Using Special Typewriter",
+      "slug": "minimum-time-to-type-word-using-special-typewriter",
+      "problemName": "1974-minimum-time-to-type-word-using-special-typewriter",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-time-to-type-word-using-special-typewriter/",
+      "folderPath": "1974-minimum-time-to-type-word-using-special-typewriter/",
+      "readmePath": "1974-minimum-time-to-type-word-using-special-typewriter/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1974-minimum-time-to-type-word-using-special-typewriter.cpp",
+          "path": "1974-minimum-time-to-type-word-using-special-typewriter/1974-minimum-time-to-type-word-using-special-typewriter.cpp",
+          "sha": "4d01930044080ffc35382363bc1a0a55595258d8",
+          "lastSyncedAt": "2026-11-30T03:08:41.766Z"
         }
       ]
     },
