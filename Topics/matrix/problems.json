@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "matrix",
+    "name": "Matrix",
+    "tagId": "61053"
+  },
+  "updatedAt": "2026-11-30T03:09:36.470Z",
+  "problems": [
+    {
+      "frontendId": "3402",
+      "title": "Minimum Operations to Make Columns Strictly Increasing",
+      "slug": "minimum-operations-to-make-columns-strictly-increasing",
+      "problemName": "3402-minimum-operations-to-make-columns-strictly-increasing",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-make-columns-strictly-increasing/",
+      "folderPath": "3402-minimum-operations-to-make-columns-strictly-increasing/",
+      "readmePath": "3402-minimum-operations-to-make-columns-strictly-increasing/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3402-minimum-operations-to-make-columns-strictly-increasing.cpp",
+          "path": "3402-minimum-operations-to-make-columns-strictly-increasing/3402-minimum-operations-to-make-columns-strictly-increasing.cpp",
+          "sha": "aa368cdccc301d1788c2e63322bac79b3943a39b",
+          "lastSyncedAt": "2026-11-30T03:09:36.470Z"
+        }
+      ]
+    }
+  ]
+}
