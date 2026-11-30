@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T03:13:52.869Z",
+  "updatedAt": "2026-11-30T03:14:13.777Z",
   "problems": [
     {
       "frontendId": "1",
@@ -84,6 +84,26 @@
           "path": "0283-move-zeroes/0283-move-zeroes.cpp",
           "sha": "88b4de2ebd25ed22929bd4e5fb8163ef88221291",
           "lastSyncedAt": "2026-11-30T03:04:47.879Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "455",
+      "title": "Assign Cookies",
+      "slug": "assign-cookies",
+      "problemName": "0455-assign-cookies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/assign-cookies/",
+      "folderPath": "0455-assign-cookies/",
+      "readmePath": "0455-assign-cookies/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0455-assign-cookies.cpp",
+          "path": "0455-assign-cookies/0455-assign-cookies.cpp",
+          "sha": "783daba27e8447dcbfbdc41af0cdcacb95ebf171",
+          "lastSyncedAt": "2026-11-30T03:14:13.777Z"
         }
       ]
     },
