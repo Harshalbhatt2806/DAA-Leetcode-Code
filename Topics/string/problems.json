@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T03:45:09.547Z",
+  "updatedAt": "2026-11-30T03:45:31.649Z",
   "problems": [
     {
       "frontendId": "3",
@@ -264,6 +264,26 @@
           "path": "1221-split-a-string-in-balanced-strings/1221-split-a-string-in-balanced-strings.cpp",
           "sha": "4f4fd0bc420d2130dbc60d7cac97f2a2b62d648b",
           "lastSyncedAt": "2026-11-30T03:28:22.670Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1249",
+      "title": "Minimum Remove to Make Valid Parentheses",
+      "slug": "minimum-remove-to-make-valid-parentheses",
+      "problemName": "1249-minimum-remove-to-make-valid-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/",
+      "folderPath": "1249-minimum-remove-to-make-valid-parentheses/",
+      "readmePath": "1249-minimum-remove-to-make-valid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1249-minimum-remove-to-make-valid-parentheses.cpp",
+          "path": "1249-minimum-remove-to-make-valid-parentheses/1249-minimum-remove-to-make-valid-parentheses.cpp",
+          "sha": "08c8186b8ae3b9ae4b8541a5548ceeb4c7542d6b",
+          "lastSyncedAt": "2026-11-30T03:45:31.649Z"
         }
       ]
     },
