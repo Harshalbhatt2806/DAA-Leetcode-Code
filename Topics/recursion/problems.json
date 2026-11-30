@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-11-30T03:50:43.420Z",
+  "updatedAt": "2026-11-30T03:51:04.101Z",
   "problems": [
     {
       "frontendId": "2",
@@ -83,7 +83,7 @@
           "filename": "0342-power-of-four.cpp",
           "path": "0342-power-of-four/0342-power-of-four.cpp",
           "sha": "e688c84de2859a0cf7e9048116a652ff9dbfe032",
-          "lastSyncedAt": "2026-11-30T03:43:14.040Z"
+          "lastSyncedAt": "2026-11-30T03:51:04.101Z"
         }
       ]
     }
