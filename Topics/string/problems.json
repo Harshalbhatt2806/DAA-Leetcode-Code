@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T03:10:12.363Z",
+  "updatedAt": "2026-11-30T03:11:55.731Z",
   "problems": [
     {
       "frontendId": "125",
@@ -104,6 +104,26 @@
           "path": "1108-defanging-an-ip-address/1108-defanging-an-ip-address.cpp",
           "sha": "dc524c06c0c7e58626feb948e8c7e8698267aba7",
           "lastSyncedAt": "2026-11-30T03:04:19.619Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1221",
+      "title": "Split a String in Balanced Strings",
+      "slug": "split-a-string-in-balanced-strings",
+      "problemName": "1221-split-a-string-in-balanced-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/split-a-string-in-balanced-strings/",
+      "folderPath": "1221-split-a-string-in-balanced-strings/",
+      "readmePath": "1221-split-a-string-in-balanced-strings/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1221-split-a-string-in-balanced-strings.cpp",
+          "path": "1221-split-a-string-in-balanced-strings/1221-split-a-string-in-balanced-strings.cpp",
+          "sha": "4f4fd0bc420d2130dbc60d7cac97f2a2b62d648b",
+          "lastSyncedAt": "2026-11-30T03:11:55.731Z"
         }
       ]
     },
