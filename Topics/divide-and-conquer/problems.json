@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-11-30T03:34:09.517Z",
+  "updatedAt": "2026-11-30T03:35:05.745Z",
   "problems": [
     {
       "frontendId": "106",
@@ -324,6 +324,26 @@
           "path": "0918-maximum-sum-circular-subarray/0918-maximum-sum-circular-subarray.cpp",
           "sha": "3d801a756a787e734b7434be714d29c5a2a20849",
           "lastSyncedAt": "2026-11-30T03:21:47.684Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "932",
+      "title": "Beautiful Array",
+      "slug": "beautiful-array",
+      "problemName": "0932-beautiful-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/beautiful-array/",
+      "folderPath": "0932-beautiful-array/",
+      "readmePath": "0932-beautiful-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0932-beautiful-array.cpp",
+          "path": "0932-beautiful-array/0932-beautiful-array.cpp",
+          "sha": "ae859a392c97d7f465f4587db1ad0d4a3f169fe0",
+          "lastSyncedAt": "2026-11-30T03:35:05.745Z"
         }
       ]
     },
