@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T03:15:49.171Z",
+  "updatedAt": "2026-11-30T03:17:05.948Z",
   "problems": [
     {
       "frontendId": "14",
@@ -264,6 +264,26 @@
           "path": "2027-minimum-moves-to-convert-string/2027-minimum-moves-to-convert-string.cpp",
           "sha": "2b7a0dc8653f30966853cf11328ad351b83e2af5",
           "lastSyncedAt": "2026-11-30T03:07:41.863Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2343",
+      "title": "Query Kth Smallest Trimmed Number",
+      "slug": "query-kth-smallest-trimmed-number",
+      "problemName": "2343-query-kth-smallest-trimmed-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/query-kth-smallest-trimmed-number/",
+      "folderPath": "2343-query-kth-smallest-trimmed-number/",
+      "readmePath": "2343-query-kth-smallest-trimmed-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2343-query-kth-smallest-trimmed-number.cpp",
+          "path": "2343-query-kth-smallest-trimmed-number/2343-query-kth-smallest-trimmed-number.cpp",
+          "sha": "93772f95266d7622ec998aa0316cc3b1957cbf35",
+          "lastSyncedAt": "2026-11-30T03:17:05.948Z"
         }
       ]
     },
