@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T03:27:13.212Z",
+  "updatedAt": "2026-11-30T03:27:41.621Z",
   "problems": [
     {
       "frontendId": "1",
@@ -523,7 +523,7 @@
           "filename": "1403-minimum-subsequence-in-non-increasing-order.cpp",
           "path": "1403-minimum-subsequence-in-non-increasing-order/1403-minimum-subsequence-in-non-increasing-order.cpp",
           "sha": "2c866ae70da3eb252f8eff224781ad9130234a9b",
-          "lastSyncedAt": "2026-11-30T03:11:27.523Z"
+          "lastSyncedAt": "2026-11-30T03:27:41.621Z"
         }
       ]
     },
