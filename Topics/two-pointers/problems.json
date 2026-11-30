@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-30T03:14:01.380Z",
+  "updatedAt": "2026-11-30T03:14:13.777Z",
   "problems": [
     {
       "frontendId": "26",
@@ -104,6 +104,26 @@
           "path": "0344-reverse-string/0344-reverse-string.cpp",
           "sha": "b36bcc80c7838012a6f5b9441ec481c5de7c2bc7",
           "lastSyncedAt": "2026-11-30T03:04:38.108Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "455",
+      "title": "Assign Cookies",
+      "slug": "assign-cookies",
+      "problemName": "0455-assign-cookies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/assign-cookies/",
+      "folderPath": "0455-assign-cookies/",
+      "readmePath": "0455-assign-cookies/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0455-assign-cookies.cpp",
+          "path": "0455-assign-cookies/0455-assign-cookies.cpp",
+          "sha": "783daba27e8447dcbfbdc41af0cdcacb95ebf171",
+          "lastSyncedAt": "2026-11-30T03:14:13.777Z"
         }
       ]
     },
