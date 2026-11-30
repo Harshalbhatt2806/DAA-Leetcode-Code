@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T03:52:38.179Z",
+  "updatedAt": "2026-11-30T03:53:10.534Z",
   "problems": [
     {
       "frontendId": "2",
@@ -384,6 +384,26 @@
           "path": "2520-count-the-digits-that-divide-a-number/2520-count-the-digits-that-divide-a-number.cpp",
           "sha": "8ed2e9b2f1f9a4cff60f3e2ffb34d158a51b0cf2",
           "lastSyncedAt": "2026-11-30T03:52:30.876Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2544",
+      "title": "Alternating Digit Sum",
+      "slug": "alternating-digit-sum",
+      "problemName": "2544-alternating-digit-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/alternating-digit-sum/",
+      "folderPath": "2544-alternating-digit-sum/",
+      "readmePath": "2544-alternating-digit-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2544-alternating-digit-sum.cpp",
+          "path": "2544-alternating-digit-sum/2544-alternating-digit-sum.cpp",
+          "sha": "fbddeb0e8553d35486c48235a35c145179e2029b",
+          "lastSyncedAt": "2026-11-30T03:53:10.534Z"
         }
       ]
     },
