@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-11-30T03:50:45.427Z",
+  "updatedAt": "2026-11-30T03:52:18.456Z",
   "problems": [
     {
       "frontendId": "37",
@@ -104,6 +104,26 @@
           "path": "1738-find-kth-largest-xor-coordinate-value/1738-find-kth-largest-xor-coordinate-value.cpp",
           "sha": "37ebc368a8fb8eb811f957bb88b4a07c27313783",
           "lastSyncedAt": "2026-11-30T03:18:28.915Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2257",
+      "title": "Count Unguarded Cells in the Grid",
+      "slug": "count-unguarded-cells-in-the-grid",
+      "problemName": "2257-count-unguarded-cells-in-the-grid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-unguarded-cells-in-the-grid/",
+      "folderPath": "2257-count-unguarded-cells-in-the-grid/",
+      "readmePath": "2257-count-unguarded-cells-in-the-grid/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2257-count-unguarded-cells-in-the-grid.cpp",
+          "path": "2257-count-unguarded-cells-in-the-grid/2257-count-unguarded-cells-in-the-grid.cpp",
+          "sha": "b8513e90fc7dfec251b7d72d532d1ed07b2c1280",
+          "lastSyncedAt": "2026-11-30T03:52:18.456Z"
         }
       ]
     },
