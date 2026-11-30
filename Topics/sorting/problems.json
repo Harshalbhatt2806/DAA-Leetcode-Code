@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-30T03:11:10.442Z",
+  "updatedAt": "2026-11-30T03:11:27.523Z",
   "problems": [
+    {
+      "frontendId": "1403",
+      "title": "Minimum Subsequence in Non-Increasing Order",
+      "slug": "minimum-subsequence-in-non-increasing-order",
+      "problemName": "1403-minimum-subsequence-in-non-increasing-order",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-subsequence-in-non-increasing-order/",
+      "folderPath": "1403-minimum-subsequence-in-non-increasing-order/",
+      "readmePath": "1403-minimum-subsequence-in-non-increasing-order/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1403-minimum-subsequence-in-non-increasing-order.cpp",
+          "path": "1403-minimum-subsequence-in-non-increasing-order/1403-minimum-subsequence-in-non-increasing-order.cpp",
+          "sha": "2c866ae70da3eb252f8eff224781ad9130234a9b",
+          "lastSyncedAt": "2026-11-30T03:11:27.523Z"
+        }
+      ]
+    },
     {
       "frontendId": "1710",
       "title": "Maximum Units on a Truck",
