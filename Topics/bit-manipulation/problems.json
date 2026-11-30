@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-11-30T03:44:55.617Z",
+  "updatedAt": "2026-11-30T03:47:32.256Z",
   "problems": [
     {
       "frontendId": "136",
@@ -164,6 +164,26 @@
           "path": "1763-longest-nice-substring/1763-longest-nice-substring.cpp",
           "sha": "8707ac94ddcefb8b40c18b7f20e1870dfa990273",
           "lastSyncedAt": "2026-11-30T03:30:47.685Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1930",
+      "title": "Unique Length-3 Palindromic Subsequences",
+      "slug": "unique-length-3-palindromic-subsequences",
+      "problemName": "1930-unique-length-3-palindromic-subsequences",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-length-3-palindromic-subsequences/",
+      "folderPath": "1930-unique-length-3-palindromic-subsequences/",
+      "readmePath": "1930-unique-length-3-palindromic-subsequences/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1930-unique-length-3-palindromic-subsequences.cpp",
+          "path": "1930-unique-length-3-palindromic-subsequences/1930-unique-length-3-palindromic-subsequences.cpp",
+          "sha": "e206ac8c4ff5705a55cd374367ea37c3dcfcefd8",
+          "lastSyncedAt": "2026-11-30T03:47:32.256Z"
         }
       ]
     },
