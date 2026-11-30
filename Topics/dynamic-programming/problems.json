@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-30T03:34:40.382Z",
+  "updatedAt": "2026-11-30T03:39:14.855Z",
   "problems": [
+    {
+      "frontendId": "5",
+      "title": "Longest Palindromic Substring",
+      "slug": "longest-palindromic-substring",
+      "problemName": "0005-longest-palindromic-substring",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindromic-substring/",
+      "folderPath": "0005-longest-palindromic-substring/",
+      "readmePath": "0005-longest-palindromic-substring/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0005-longest-palindromic-substring.c",
+          "path": "0005-longest-palindromic-substring/0005-longest-palindromic-substring.c",
+          "sha": "342d326170834ede9a6c23abd36c4e133434dda5",
+          "lastSyncedAt": "2026-11-30T03:39:14.855Z"
+        }
+      ]
+    },
     {
       "frontendId": "918",
       "title": "Maximum Sum Circular Subarray",
