@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-30T03:41:45.722Z",
+  "updatedAt": "2026-11-30T03:44:55.617Z",
   "problems": [
     {
       "frontendId": "5",
@@ -84,6 +84,26 @@
           "path": "2900-longest-unequal-adjacent-groups-subsequence-i/2900-longest-unequal-adjacent-groups-subsequence-i.cpp",
           "sha": "44180544804ffb121d5712e3bc3faec38d99a7e5",
           "lastSyncedAt": "2026-11-30T03:34:40.382Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3954",
+      "title": "Sum of Compatible Numbers in Range I",
+      "slug": "sum-of-compatible-numbers-in-range-i",
+      "problemName": "3954-sum-of-compatible-numbers-in-range-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-compatible-numbers-in-range-i/",
+      "folderPath": "3954-sum-of-compatible-numbers-in-range-i/",
+      "readmePath": "3954-sum-of-compatible-numbers-in-range-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3954-sum-of-compatible-numbers-in-range-i.cpp",
+          "path": "3954-sum-of-compatible-numbers-in-range-i/3954-sum-of-compatible-numbers-in-range-i.cpp",
+          "sha": "97baf081964bb4c6d0f492f9bcd6c82ce009b7b6",
+          "lastSyncedAt": "2026-11-30T03:44:55.617Z"
         }
       ]
     }
